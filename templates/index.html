@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Waste Management System</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h1>Waste Management System</h1>
+
+    <form action="/submit" method="POST">
+        <input type="text" name="name" placeholder="Enter Name" required>
+        <input type="text" name="location" placeholder="Enter Location" required>
+
+        <select name="waste_type">
+            <option>Plastic</option>
+            <option>Organic</option>
+            <option>Metal</option>
+            <option>Paper</option>
+        </select>
+
+        <button type="submit">Submit Report</button>
+    </form>
+</div>
+
+</body>
+</html>
